@@ -1,0 +1,38 @@
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 60px;
+        background: var(--white-color);
+        flex-direction: column;
+        width: 200px;
+        padding: 1rem;
+        transform: translateX(100%);
+        opacity: 0;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    /* SKILLS RESPONSIVE */
+    @media (max-width: 1024px) {
+        .skills-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .skills-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    .nav-links.active {
+        display: flex;
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    .burger {
+        display: block;
+    }
+}
